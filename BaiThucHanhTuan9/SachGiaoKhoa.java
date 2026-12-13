@@ -17,11 +17,11 @@ public class SachGiaoKhoa extends Sach {
     public void xuat() {
         super.xuat();
         System.out.println("Tinh trang: " + tinhTrang);
-        System.out.println("Thanh tien: " + thanhTien());
+        System.out.println("Thanh tien: " + tinhThanhTien());
     }
 
     @Override
-    public double thanhTien() {
+    public double tinhThanhTien() {
         if (tinhTrang.equalsIgnoreCase("Moi")) {
             return soLuong * donGia;
         } else {

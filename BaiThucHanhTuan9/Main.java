@@ -51,17 +51,21 @@ public class Main {
         // Tinh tong thanh tien sach giao khoa
         double tongSGK = 0;
         for (SachGiaoKhoa sgk : dsSachGiaoKhoa) {
-            tongSGK += sgk.thanhTien();
+            tongSGK += sgk.tinhThanhTien();
         }
 
         // Tinh tong thanh tien sach tham khao
         double tongSTK = 0;
         for (SachThamKhao stk : dsSachThamKhao) {
-            tongSTK += stk.thanhTien();
+            tongSTK += stk.tinhThanhTien();
         }
 
         System.out.println("\nTong thanh tien sach giao khoa: " + tongSGK);
         System.out.println("Tong thanh tien sach tham khao: " + tongSTK);
+
+        // Tinh tong tien tat ca sach trong thu vien
+        double tongTienThuVien = tongSGK + tongSTK;
+        System.out.println("Tong tien tat ca sach trong thu vien: " + tongTienThuVien);
 
         // Tinh trung binh don gia sach tham khao
         double tongDonGia = 0;

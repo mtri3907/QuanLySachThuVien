@@ -3,7 +3,7 @@ package BaiThucHanhTuan9;
 import java.time.LocalDate;
 import java.util.Scanner;
 
-public class Sach {
+public abstract class Sach implements IThanhtien {
     protected String maSach;
     protected LocalDate ngayNhap;
     protected double donGia;
@@ -41,9 +41,8 @@ public class Sach {
         System.out.println("Nha xuat ban: " + nhaXuatBan);
     }
 
-    public double thanhTien() {
-        return 0;
-    }
+    @Override
+    public abstract double tinhThanhTien();
 
     public double getDonGia() {
         return donGia;

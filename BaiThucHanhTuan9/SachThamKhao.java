@@ -18,11 +18,11 @@ public class SachThamKhao extends Sach {
     public void xuat() {
         super.xuat();
         System.out.println("Thue: " + thue);
-        System.out.println("Thanh tien: " + thanhTien());
+        System.out.println("Thanh tien: " + tinhThanhTien());
     }
 
     @Override
-    public double thanhTien() {
+    public double tinhThanhTien() {
         return soLuong * donGia + thue;
     }
 }
